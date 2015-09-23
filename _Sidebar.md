@@ -1,1 +1,1 @@
-[https://github.com/t3qs/cms/wiki](개발환경 시나리오)
+[개발환경 시나리오](https://github.com/t3qs/cms/wiki)
