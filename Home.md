@@ -6,17 +6,24 @@
 * 이슈 등록
 * 개발자 assign
 
+
 ## 2. IDE
 * Commit 할때 메시지에 이슈키, 옵션, 코멘트 작성
 
 ## 3. GitHub
 ## 4. Jenkins
+서버URL: 192.168.0.112:5000
 * Git 소스 pull
 * maven build
 * sonar check
 * Jboss deploy
 
 ## 5. SonarQube
+서버URL: 192.168.0.112:9000
 * dashboard 확인
 ## 6. Test
 * Application test
+
+## 6. 기타
+### redmine
+서버URL: 192.168.0.112:3000
